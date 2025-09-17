@@ -1,0 +1,16 @@
+﻿@page
+@model ASP_HW3.Pages.SuccessModel
+@{
+    ViewData["Title"] = "Успіх";
+}
+
+<h2>Успішна дія</h2>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <p>@TempData["SuccessMessage"]</p>
+}
+else
+{
+    <p>Ваша дія виконана успішно!</p>
+}
